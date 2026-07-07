@@ -5,12 +5,13 @@ Software: Raylib 6.0, ImGui, G++ 20, CMake, Ubuntu, Clion, JSON for Modern C++<b
 
 ## File Structure
 ```
-output/sms_refactor/
+SMS/
 ├── CMakeLists.txt
 ├── README.md
 ├── assets/
-│   ├── WordPredictor.cpp.reference
-│   └── WordPredictor.hpp.reference
+│   ├── drone_font_clean.csv
+│   ├── json.hpp
+│   └── word_predictions.json
 ├── include/
 │   ├── app/
 │   │   └── Application.hpp
@@ -31,20 +32,20 @@ output/sms_refactor/
 │   └── ui/
 │       └── DebugUI.hpp
 └── src/
-├── app/
-│   └── Application.cpp
-├── camera/
-│   └── CameraController.cpp
-├── display/
-│   └── SmsDisplayModel.cpp
-├── main.cpp
-├── predict/
-│   ├── PredictionService.cpp
-│   └── WordPredictor.cpp
-├── render/
-│   └── DisplayRenderer.cpp
-├── text/
-│   └── DroneFont.cpp
-└── ui/
-└── DebugUI.cpp
+    ├── app/
+    │   └── Application.cpp
+    ├── camera/
+    │   └── CameraController.cpp
+    ├── display/
+    │   └── SmsDisplayModel.cpp
+    ├── predict/
+    │   ├── PredictionService.cpp
+    │   └── WordPredictor.cpp
+    ├── render/
+    │   └── DisplayRenderer.cpp
+    ├── text/
+    │   └── DroneFont.cpp
+    ├── ui/
+    │   └── DebugUI.cpp
+    └── main.cpp
 ```
